@@ -48,7 +48,7 @@ def display_ui():
 def display_footer():
     """Displays a custom footer."""
     footer = """<div style="position: fixed; bottom: 0; left: 20px;">
-                <p>Developed with ❤ by <a href="https://github.com/balewgize" target="_blank">@balewgize</a></p>
+                <p>DEVELOPED BY SACHIN </p>
                 </div>"""
     st.sidebar.markdown(footer, unsafe_allow_html=True)
 
